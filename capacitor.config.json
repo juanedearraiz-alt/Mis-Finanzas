@@ -1,0 +1,8 @@
+{
+  "appId": "com.misfinanzas.app",
+  "appName": "mis-finanzas",
+  "webDir": "www",
+  "server": {
+    "url": "https://juanedearraiz-alt.github.io/Mis-Finanzas/",
+    "cleartext": true
+  }
